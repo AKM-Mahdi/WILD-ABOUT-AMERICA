@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wild About America — Small-Group National Park Tours</title>
+<meta name="description" content="Guided day tours and multi-day trips through America's national parks with local guides and small groups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div style="width: 100%; background: #F7F7F7; color: #212121; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 300; font-size: 16px; line-height: 1.5">
+
+<!-- HERO (header overlaid) -->
+<section class="heroSection" style="position: relative; min-height: 1020px; display: flex; flex-direction: column; overflow: hidden; color: #FFFFFF; background: #1F2A22">
+  <div class="heroBg heroSlides" aria-hidden="true">
+    <div class="heroSlide isActive" style="background-image: url('assets/hero-topdown.jpg'); background-position: center 45%"></div>
+    <div class="heroSlide" style="background-image: url('assets/hero-ocean.jpg'); background-position: center 30%"></div>
+    <div class="heroSlide" style="background-image: url('assets/hero-snow-road.jpg'); background-position: center 55%"></div>
+    <div class="heroSlide" style="background-image: url('assets/hero-forest.jpg'); background-position: center"></div>
+  </div>
+  <!-- legibility overlay -->
+  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12,18,14,.55) 0%, rgba(12,18,14,.12) 28%, rgba(12,18,14,.18) 55%, rgba(12,18,14,.72) 100%); pointer-events: none"></div>
+
+  <!-- HEADER -->
+  <header class="siteHeader" style="position: relative; z-index: 5; padding: 16px 50px 0">
+    <div style="max-width: 1400px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+      <a href="#" class="siteLogo" aria-label="Wild About America home" style="display: flex; align-items: center; flex: 1 1 0; min-width: 200px">
+        <svg viewBox="0 0 220 220" width="64" height="64" role="img" aria-label="Wild About America" style="flex: none; display: block">
+  <defs><clipPath id="wbTopH"><rect x="0" y="0" width="220" height="114"></rect></clipPath></defs>
+  <circle cx="110" cy="110" r="100" fill="#1E2E23"></circle>
+  <circle cx="110" cy="110" r="104" fill="none" stroke="#FFFFFF" stroke-width="4"></circle>
+  <circle cx="110" cy="110" r="95" fill="none" stroke="#FFFFFF" stroke-width="1.6"></circle>
+  <g clip-path="url(#wbTopH)">
+    <circle cx="132" cy="74" r="21" fill="#CEE253"></circle>
+    <path d="M40 112 L62 92 L68 96 L80 82 L88 88 L104 62 L111 70 L118 54 L134 80 L141 75 L170 112 Z" fill="#FFFFFF"></path>
+    <path d="M118 54 L114 70 L118 67 L115 84 L123 72 L121 64 Z M104 62 L100 75 L104 72 L101 84 L107 74 Z M80 82 L77 93 L81 90 L79 98 L84 90 Z M141 75 L140 86 L146 84 Z" fill="#1E2E23"></path>
+    
+    <path d="M46 80 l-5 9 h3 l-6 9 h3 l-6 10 h4 v4 h14 v-4 h4 l-6-10 h3 l-6-9 h3 Z M34 94 l-4 7 h2 l-4 7 h3 v4 h8 v-4 h3 l-4-7 h2 Z M176 80 l-5 9 h3 l-6 9 h3 l-6 10 h4 v4 h14 v-4 h4 l-6-10 h3 l-6-9 h3 Z M188 94 l-4 7 h2 l-4 7 h3 v4 h8 v-4 h3 l-4-7 h2 Z" fill="#FFFFFF"></path>
+  </g>
+  <path d="M8 110 L212 110 L208 134 L212 158 L8 158 L12 134 Z" fill="#1E2E23" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"></path>
+  <circle cx="24" cy="134" r="3" fill="#FFFFFF"></circle><circle cx="196" cy="134" r="3" fill="#FFFFFF"></circle>
+  <text x="110" y="143" text-anchor="middle" textLength="152" lengthAdjust="spacingAndGlyphs" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="700" font-size="25" fill="#FFFFFF">WILDABOUTAMERICA</text>
+  <text x="72" y="183" text-anchor="middle" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="500" font-size="10" letter-spacing="3" fill="#FFFFFF">ESTD</text>
+  <text x="110" y="196" text-anchor="middle" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="700" font-size="34" fill="#CEE253">W</text>
+  <text x="149" y="183" text-anchor="middle" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="500" font-size="10" letter-spacing="3" fill="#FFFFFF">2026</text>
+</svg>
+
+      </a>
+      <nav class="mainNav" style="display: flex; align-items: center; flex-wrap: wrap; justify-content: center; font-size: 13px; font-weight: 300">
+        <a href="#" class="navlink">Tours <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <a href="#" class="navlink">Destinations <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <a href="#" class="navlink">Our Guides</a>
+        <a href="#" class="navlink">Pricing</a>
+      </nav>
+      <div class="headerRight" style="flex: 1 1 0; min-width: 180px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; font-size: 13px">
+        <a href="#" class="navlink">Contact</a>
+        <a href="#" class="btnPill btnAccent" style="background: #CEE253; color: #212121; padding: 8px 22px; border-radius: 720px; font-weight: 500; letter-spacing: .04em; white-space: nowrap">Book a Trip</a>
+        <button class="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CENTER CONTENT -->
+  <div class="heroIntro" style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 60px 24px 40px">
+    <span style="font-size: 11px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; opacity: .95">12 national parks · 8 states · Guided by locals</span>
+    <h1 class="heroTitle" style="margin: 12px 0 22px; font-size: 64px; line-height: 1.02; font-weight: 700; letter-spacing: .005em; max-width: 1000px; text-shadow: 0 2px 30px rgba(0,0,0,.18)">Wild About<br>America</h1>
+    <a href="#" class="btnPill btnOutline" style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 22px; border: 1px solid rgba(255,255,255,.9); border-radius: 720px; font-weight: 400; font-size: 13px; letter-spacing: .04em">Explore Tours
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+  </div>
+
+  <!-- BOTTOM ROW -->
+  <div class="heroBottom" data-reveal style="position: relative; z-index: 2; padding: 0 50px 250px; max-width: 1500px; width: 100%; box-sizing: border-box; margin: 0 auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap">
+    <div style="display: flex; align-items: flex-end; gap: 16px">
+      <span style="font-size: 44px; line-height: .9; font-weight: 700; letter-spacing: .01em">1,200+</span>
+      <span style="font-size: 13px; line-height: 1.4; letter-spacing: .02em; max-width: 190px; padding-bottom: 2px">travelers have explored America's wild places with us</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 12px">
+      <span style="display: flex">
+        <span style="width: 38px; height: 38px; border-radius: 50%; background: #C9B79C; border: 2px solid #FFFFFF"></span>
+        <span style="width: 38px; height: 38px; border-radius: 50%; background: #7E9B6E; border: 2px solid #FFFFFF; margin-left: -12px"></span>
+        <span style="width: 38px; height: 38px; border-radius: 50%; background: #D98E5B; border: 2px solid #FFFFFF; margin-left: -12px"></span>
+        <span style="width: 38px; height: 38px; border-radius: 50%; background: #CEE253; color: #212121; border: 2px solid #FFFFFF; margin-left: -12px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">4.9</span>
+      </span>
+      <span style="line-height: 1.4; letter-spacing: .02em">Rated 4.9 / 5<br><span style="opacity: .8">from 860 trip reviews</span></span>
+    </div>
+  </div>
+
+  <!-- HERO SLIDER CONTROLS -->
+  <div class="heroControls"><button class="heroArrow heroPrev" type="button" aria-label="Previous image"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"></path></svg></button><div class="heroDots"></div><button class="heroArrow heroNext" type="button" aria-label="Next image"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"></path></svg></button></div>
+
+  <!-- CLOUD SHAPE fading into the next section -->
+  <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -2px; height: 320px; z-index: 1; pointer-events: none; overflow: hidden">
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 220px; background: linear-gradient(180deg, rgba(247,247,247,0) 0%, rgba(247,247,247,.7) 50%, #F7F7F7 75%)"></div>
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: -8%; bottom: -150px; width: 640px; height: auto; opacity: 0.9; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 14%; bottom: -175px; width: 560px; height: auto; opacity: 0.85; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 32%; bottom: -140px; width: 620px; height: auto; opacity: 0.95; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 50%; bottom: -170px; width: 600px; height: auto; opacity: 0.9; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 66%; bottom: -145px; width: 640px; height: auto; opacity: 0.9; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 84%; bottom: -165px; width: 580px; height: auto; opacity: 0.95; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 2%; bottom: -215px; width: 700px; height: auto; opacity: 1; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 26%; bottom: -230px; width: 720px; height: auto; opacity: 1; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 48%; bottom: -220px; width: 700px; height: auto; opacity: 1; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 72%; bottom: -225px; width: 740px; height: auto; opacity: 1; filter: brightness(.97);">
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 140px; background: linear-gradient(180deg, rgba(247,247,247,0) 0%, #F7F7F7 45%, #F7F7F7 100%)"></div>
+  </div>
+</section>
+
+<!-- OVERVIEW: DAY TOUR / MULTI DAY TOUR -->
+<section style="padding: 70px 50px 120px">
+  <div data-reveal style="max-width: 1400px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch">
+
+    <!-- left: intro -->
+    <div style="flex: 1 1 340px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 560px">
+      <div>
+        <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase"><span style="width: 7px; height: 7px; border-radius: 50%; background: #CEE253"></span>Overview</span>
+        <h2 style="margin: 22px 0 22px; font-size: 38px; line-height: 1.15; font-weight: 400; letter-spacing: .005em; color: #212121; max-width: 440px">Pick your pace and explore America's wild side <span style="color: #9A9A9A">— your way</span></h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 12px; font-weight: 500; letter-spacing: .02em">
+          <span style="display: inline-flex; align-items: center; gap: 6px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Local Guides</span>
+          <span style="display: inline-flex; align-items: center; gap: 6px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Small Groups</span>
+          <span style="display: inline-flex; align-items: center; gap: 6px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Hotel Pickup</span>
+        </div>
+        <p style="margin: 26px 0 0; font-size: 14px; line-height: 1.6; letter-spacing: .01em; color: #6B6B6B; max-width: 430px">Got one free day or a whole week? Join a guided day trip to a single park, or go deeper with a multi-day tour that strings together canyons, lakes and mountain trails — with lodging, meals and transport handled for you.</p>
+      </div>
+      <a href="#" class="arrowLink" style="display: inline-flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 500; letter-spacing: .02em; align-self: flex-start">View All Tours
+        
+        <span class="arrowCircle" style="width: 40px; height: 40px; border-radius: 50%; background: #EAEAEA; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span></a>
+    </div>
+
+    <!-- middle: DAY TOUR box -->
+    <div class="dayTourSlider" data-slides='[{"img": "assets/day-tour.jpg", "pos": "center bottom", "title": "One Day.<br>One Wild Park.", "sub": "Guided hikes from sunrise to sunset \u00b7 8\u201310 hrs", "price": "$149"}, {"img": "assets/river-kayak.jpg", "pos": "center", "title": "Paddle the<br>Quiet River.", "sub": "Calm-water kayaking with a local guide \u00b7 5 hrs", "price": "$129"}, {"img": "assets/river-boat.jpg", "pos": "center 40%", "title": "Golden Hour<br>Canyon Cruise.", "sub": "Scenic boat ride and sunset picnic \u00b7 4 hrs", "price": "$119"}, {"img": "assets/aerial-hills.jpg", "pos": "center 60%", "title": "Rolling Hills<br>Road Trip.", "sub": "Scenic drive with lookout stops \u00b7 9 hrs", "price": "$169"}]' style="flex: 1 1 360px; min-height: 560px; border-radius: 28px; overflow: hidden; position: relative; color: #FFFFFF; background: #6E8AA8; display: flex; flex-direction: column; justify-content: space-between; padding: 22px">
+      <div class="slideStage" style="position: absolute; inset: 0"></div>
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 40%, rgba(0,0,0,.6) 100%)"></div>
+      <div style="position: relative; display: flex; align-items: center; justify-content: space-between">
+        <span style="padding: 7px 14px; border-radius: 720px; background: rgba(255,255,255,.22); backdrop-filter: blur(8px); font-size: 11px; font-weight: 500; letter-spacing: .06em">Day Tour</span>
+        <span style="display: flex; gap: 8px">
+          <span class="sliderBtn sliderPrev" role="button" tabindex="0" aria-label="Previous" style="width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.22); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></span>
+          <span class="sliderBtn sliderNext" role="button" tabindex="0" aria-label="Next" style="width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.22); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
+        </span>
+      </div>
+      <div class="slideText" style="position: relative">
+        <h3 class="slideTitle" style="margin: 0; font-size: 30px; line-height: 1.12; font-weight: 400; letter-spacing: .005em">One Day.<br>One Wild Park.</h3>
+        <p class="slideSub" style="margin: 10px 0 18px; font-size: 13px; letter-spacing: .02em; opacity: .9">Guided hikes from sunrise to sunset · 8–10 hrs</p>
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <span style="font-size: 13px; letter-spacing: .02em">From <strong class="slidePrice" style="font-size: 18px; font-weight: 700">$149</strong> / person</span>
+          <a href="#" class="btnPill btnAccent" style="background: #CEE253; color: #212121; padding: 8px 18px; border-radius: 720px; font-size: 12px; font-weight: 500; letter-spacing: .04em">Book Day Tour</a>
+        </div>
+        <div class="sliderDots"></div>
+      </div>
+    </div>
+
+    <!-- right: MULTI DAY TOUR box -->
+    <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 22px">
+      <div style="font-size: 13px; letter-spacing: .02em">
+        <div style="display: flex; justify-content: space-between; padding: 0 0 16px; border-bottom: 1px solid #E2E2E2"><span style="color: #8A8A8A">Duration</span><strong style="font-weight: 500">3 – 10 Days</strong></div>
+        <div style="display: flex; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid #E2E2E2"><span style="color: #8A8A8A">Stay</span><strong style="font-weight: 500">Lodges &amp; Cabins</strong></div>
+        <div style="display: flex; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid #E2E2E2"><span style="color: #8A8A8A">Group size</span><strong style="font-weight: 500">Max 12 Travelers</strong></div>
+      </div>
+      <div style="flex: 1; background: #FFFFFF; border-radius: 28px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 360px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <span style="display: flex; align-items: center; gap: 12px">
+            <span style="width: 48px; height: 48px; border-radius: 14px; background: #7B8C6A url('assets/multi-day.jpg') center / cover no-repeat; flex: none"></span>
+            <span style="padding: 7px 14px; border-radius: 720px; background: #F1F1F1; font-size: 11px; font-weight: 500; letter-spacing: .06em">Multi Day Tour</span>
+          </span>
+          <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="color: #212121; font-size: 16px; font-weight: 700">$1,290</strong></span>
+        </div>
+        <div>
+          <h3 style="margin: 0 0 12px; font-size: 22px; line-height: 1.25; font-weight: 400; letter-spacing: .005em; color: #212121">Several parks. One unforgettable road trip.</h3>
+          <p style="margin: 0; font-size: 14px; line-height: 1.6; letter-spacing: .01em; color: #6B6B6B">Wake up next to canyons, lakes and mountains. Our multi-day tours link the best national parks into one easy, fully planned adventure.</p>
+        </div>
+        <a href="#" class="arrowLink" style="display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 500; letter-spacing: .02em">Explore Multi Day Tours
+          
+        <span class="arrowCircle" style="width: 40px; height: 40px; border-radius: 50%; background: #EFEFEF; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DAY TOURS PACKAGES -->
+<section style="padding: 20px 50px 110px">
+  <div style="max-width: 1400px; margin: 0 auto">
+    <div data-reveal style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 36px">
+      <div>
+        <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase"><span style="width: 7px; height: 7px; border-radius: 50%; background: #CEE253"></span>Day Tours</span>
+        <h2 style="margin: 20px 0 0; font-size: 38px; line-height: 1.15; font-weight: 400; letter-spacing: .005em; color: #212121; max-width: 620px">Short on time? Explore a park <span style="color: #9A9A9A">in a single day</span></h2>
+      </div>
+      <a href="#" class="arrowLink" style="display: inline-flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 500; letter-spacing: .02em">See All Day Tours
+        
+        <span class="arrowCircle" style="width: 40px; height: 40px; border-radius: 50%; background: #EAEAEA; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span></a>
+    </div>
+    <div data-reveal style="display: flex; flex-wrap: wrap; gap: 10px">
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/river-boat.jpg') center 40% / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">sunrise</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Canyon Rim Walk</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">An easy, guided walk along the rim with lookouts at golden hour.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>6 hrs</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Easy</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Lunch incl.</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$149</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/river-kayak.jpg') 65% center / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">scenic drive</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Valley &amp; Waterfalls</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">Drive the valley loop, stop at three falls and picnic by the river.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>8 hrs</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Easy</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Hotel pickup</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$169</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/river-canoes.jpg') center / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">hiking</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Red Rock Trails</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">A half-day hike through sandstone arches and slot canyons.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>7 hrs</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Moderate</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Max 10</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$189</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/green-river.jpg') center / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">wildlife</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Wildlife at Dusk</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">Spot elk, bison and eagles with a ranger-trained local guide.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>5 hrs</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Easy</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Binoculars incl.</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$129</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MULTI DAY TOURS PACKAGES -->
+<section style="padding: 0px 50px 110px">
+  <div style="max-width: 1400px; margin: 0 auto">
+    <div data-reveal style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 36px">
+      <div>
+        <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase"><span style="width: 7px; height: 7px; border-radius: 50%; background: #CEE253"></span>Multi Day Tours</span>
+        <h2 style="margin: 20px 0 0; font-size: 38px; line-height: 1.15; font-weight: 400; letter-spacing: .005em; color: #212121; max-width: 620px">Go further with tours that <span style="color: #9A9A9A">span several days</span></h2>
+      </div>
+      <a href="#" class="arrowLink" style="display: inline-flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 500; letter-spacing: .02em">See All Multi Day Tours
+        
+        <span class="arrowCircle" style="width: 40px; height: 40px; border-radius: 50%; background: #EAEAEA; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span></a>
+    </div>
+    <div data-reveal style="display: flex; flex-wrap: wrap; gap: 10px">
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/forest-river.jpg') center / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">3 days</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Canyon Country Escape</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">Two parks, one cozy lodge and a sunrise you won't forget.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>2 nights</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Lodge</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Most meals</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$690</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/aerial-hills.jpg') center 60% / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">5 days</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Pacific Northwest Loop</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">Rolling hills, old-growth forests and a rugged coastline.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>4 nights</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Cabins</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Small group</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$1,290</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/hero-topdown.jpg') center 40% / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">7 days</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">Rockies &amp; Hot Springs</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">High trails by day, natural hot springs and campfires by night.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>6 nights</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Lodges</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>All meals</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$1,890</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="tourCard arrowLink" style="flex: 1 1 260px; min-height: 500px; background: #FFFFFF; border-radius: 28px; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+        <div class="tourCardImg" style="flex: 1; min-height: 210px; border-radius: 20px; background: #3E5A44 url('assets/green-river.jpg') 8% center / cover no-repeat; position: relative; padding: 12px; display: flex; justify-content: flex-end; align-items: flex-start">
+          <span style="padding: 8px 16px; border-radius: 720px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); color: #212121; font-size: 11px; font-weight: 500; letter-spacing: .04em">10 days</span>
+        </div>
+        <div style="padding: 0 14px 12px">
+          <h3 style="margin: 0 0 8px; font-size: 22px; line-height: 1.2; font-weight: 400; letter-spacing: .005em; color: #212121">The Great American West</h3>
+          <p style="margin: 0 0 18px; font-size: 13px; line-height: 1.55; letter-spacing: .01em; color: #7A7A7A">Eight national parks in one fully guided grand road trip.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; letter-spacing: .02em; color: #555555; padding-bottom: 18px; border-bottom: 1px solid #EEEEEE"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>9 nights</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>Mixed stays</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #CEE253"></span>All-inclusive</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px">
+            <span style="font-size: 12px; letter-spacing: .02em; color: #8A8A8A">From <strong style="font-size: 18px; font-weight: 700; color: #212121">$2,950</strong> / person</span>
+            <span class="arrowCircle" style="width: 38px; height: 38px; border-radius: 50%; background: #F1F1F1; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section style="padding: 10px 50px 120px">
+  <div data-reveal style="max-width: 1400px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: stretch">
+    <div style="flex: 1 1 520px; min-height: 560px; border-radius: 28px; overflow: hidden; position: relative; color: #FFFFFF; background: #5D7A55 url('assets/about-founder.jpg') center 30% / cover no-repeat; display: flex; flex-direction: column; justify-content: space-between; padding: 22px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <span style="padding: 9px 18px; border-radius: 720px; background: rgba(255,255,255,.28); backdrop-filter: blur(10px); font-size: 12px; font-weight: 500; letter-spacing: .03em">Founder: Ryan Cole</span>
+        <span style="width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.28); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <span style="padding: 9px 18px; border-radius: 720px; background: rgba(255,255,255,.28); backdrop-filter: blur(10px); font-size: 12px; font-weight: 500; letter-spacing: .03em">Based in Moab, Utah</span>
+      </div>
+    </div>
+    <div style="flex: 1 1 520px; align-self: center; display: flex; flex-direction: column; justify-content: center; gap: 48px">
+      <div>
+        <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase"><span style="width: 7px; height: 7px; border-radius: 50%; background: #CEE253"></span>About Us</span>
+        <h2 style="margin: 22px 0 30px; font-size: 38px; line-height: 1.15; font-weight: 400; letter-spacing: .005em; color: #212121">A small team that's truly<br><span style="color: #9A9A9A">wild about America</span></h2>
+        <p style="margin: 0 0 20px; font-size: 15px; line-height: 1.6; letter-spacing: .01em; color: #6B6B6B">Wild About America started in 2014 with one van, a few friends and a love for the national parks. Today we're a small, locally owned team of guides and trip planners who still lead every tour ourselves.</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; letter-spacing: .01em; color: #6B6B6B">We keep groups small, plan the routes we'd want to take ourselves and handle every detail — so you can slow down, explore and fall in love with the wild places we call home.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 40px">
+        <div style="flex: 1 1 240px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="1.6" aria-hidden="true"><path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 012 2v4h5.5a2 2 0 012 2.3l-1.2 7A2 2 0 0117.3 20H7"></path></svg>
+          <h4 style="margin: 22px 0 14px; font-size: 15px; font-weight: 700; letter-spacing: .01em; color: #212121">Locally Owned &amp; Guided</h4>
+          <p style="margin: 0; font-size: 14px; line-height: 1.55; letter-spacing: .01em; color: #6B6B6B">No call centers or middlemen. Our own certified guides plan and lead every trip.</p>
+        </div>
+        <div style="flex: 1 1 240px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#212121" stroke-width="1.6" aria-hidden="true"><path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 012 2v4h5.5a2 2 0 012 2.3l-1.2 7A2 2 0 0117.3 20H7"></path></svg>
+          <h4 style="margin: 22px 0 14px; font-size: 15px; font-weight: 700; letter-spacing: .01em; color: #212121">Travel That Gives Back</h4>
+          <p style="margin: 0; font-size: 14px; line-height: 1.55; letter-spacing: .01em; color: #6B6B6B">We follow Leave No Trace and give 1% of every booking to park conservation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS + PHOTO STRIP -->
+<section class="statsSection" style="padding: 100px 0 110px; background: linear-gradient(180deg, #F7F7F7 0%, #EEF2E4 35%, #F7F7F7 100%); overflow: hidden; height: 713px">
+  <div style="max-width: 1400px; margin: 0 auto; padding: 0 50px">
+    <div data-reveal style="display: flex; justify-content: space-around; gap: 40px; flex-wrap: wrap">
+      <div style="flex: 1 1 280px; max-width: 340px; text-align: center">
+        <div style="position: relative; display: inline-block; padding-bottom: 18px">
+          <span class="statNumber countUp" data-to="60" data-suffix="+" style="font-size: 92px; line-height: 1; font-weight: 700; letter-spacing: -.02em; color: #1B2B1F">60+</span>
+          <span style="position: absolute; left: 50%; bottom: 4px; transform: translateX(-40%) rotate(-4deg); white-space: nowrap; padding: 6px 14px; border-radius: 720px; background: #CEE253; font-size: 12px; font-weight: 500; letter-spacing: .03em; color: #212121">Unique Tour Packages</span>
+        </div>
+        <div style="border-top: 1px dashed rgba(33,33,33,.3); margin: 22px 0 18px"></div>
+        <p style="margin: 0; font-size: 14px; line-height: 1.5; letter-spacing: .02em; color: #5A5A5A">From easy day trips to fully guided<br>multi-week road trips</p>
+      </div>
+      <div style="flex: 1 1 280px; max-width: 340px; text-align: center">
+        <div style="position: relative; display: inline-block; padding-bottom: 18px">
+          <span class="statNumber countUp" data-to="12" data-suffix="+" style="font-size: 92px; line-height: 1; font-weight: 700; letter-spacing: -.02em; color: #1B2B1F">12+</span>
+          <span style="position: absolute; left: 50%; bottom: 4px; transform: translateX(-40%) rotate(-3deg); white-space: nowrap; padding: 6px 14px; border-radius: 720px; background: #F6D9C8; font-size: 12px; font-weight: 500; letter-spacing: .03em; color: #212121">Years of Experience</span>
+        </div>
+        <div style="border-top: 1px dashed rgba(33,33,33,.3); margin: 22px 0 18px"></div>
+        <p style="margin: 0; font-size: 14px; line-height: 1.5; letter-spacing: .02em; color: #5A5A5A">Guiding small groups through America's<br>national parks since 2014</p>
+      </div>
+      <div style="flex: 1 1 280px; max-width: 340px; text-align: center">
+        <div style="position: relative; display: inline-block; padding-bottom: 18px">
+          <span class="statNumber countUp" data-to="98" data-suffix="%" style="font-size: 92px; line-height: 1; font-weight: 700; letter-spacing: -.02em; color: #1B2B1F">98%</span>
+          <span style="position: absolute; left: 50%; bottom: 4px; transform: translateX(-40%) rotate(3deg); white-space: nowrap; padding: 6px 14px; border-radius: 720px; background: #D6E4F2; font-size: 12px; font-weight: 500; letter-spacing: .03em; color: #212121">Repeat Booking Rate</span>
+        </div>
+        <div style="border-top: 1px dashed rgba(33,33,33,.3); margin: 22px 0 18px"></div>
+        <p style="margin: 0; font-size: 14px; line-height: 1.5; letter-spacing: .02em; color: #5A5A5A">Most travelers come back to plan<br>their next adventure</p>
+      </div>
+    </div>
+  </div>
+  <!-- photo strip in perspective: far on the left, near on the right -->
+  <div class="photoStripWrap" style="margin-top: 60px; height: 520px; position: relative; perspective: 1200px; perspective-origin: 60% 50%">
+    <div style="position: absolute; right: -140px; top: 30px; width: max-content; transform-origin: 100% 50%; transform: rotateY(-22deg)">
+      <div class="stripTrack">
+      <div style="flex: none; width: 360px; height: 460px; border-radius: 24px; background: #6A7F62 url('assets/forest-river.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.12)"></div>
+      <div style="flex: none; width: 360px; height: 460px; border-radius: 24px; background: #6A7F62 url('assets/river-kayak.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.12)"></div>
+      <div style="flex: none; width: 360px; height: 460px; border-radius: 24px; background: #6A7F62 url('assets/multi-day.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.12)"></div>
+      <div style="flex: none; width: 360px; height: 460px; border-radius: 24px; background: #6A7F62 url('assets/hero-topdown.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.12)"></div>
+      <div style="flex: none; width: 360px; height: 460px; border-radius: 24px; background: #6A7F62 url('assets/green-river.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.12)"></div>
+      <div style="flex: none; width: 360px; height: 460px; border-radius: 24px; background: #6A7F62 url('assets/river-boat.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.12)"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED: BEST PLACES TO VISIT -->
+<section style="padding: 90px 50px 50px; position: relative; overflow: hidden">
+  <div style="max-width: 1400px; margin: 0 auto; position: relative; min-height: 500px">
+    <div class="floatCard" style="position: absolute; left: 4%; top: 10px; width: 180px; height: 230px; transform: rotate(-9deg)">
+      <div style="width: 100%; height: 100%; border-radius: 24px; background: #5D7A55 url('assets/river-boat.jpg') center 40% / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.14)"></div>
+      <span style="position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 720px; background: rgba(255,255,255,.92); font-size: 11px; font-weight: 500; letter-spacing: .03em; color: #212121; white-space: nowrap"><svg width="11" height="11" viewBox="0 0 24 24" fill="#212121" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"></path></svg>Yellowstone <span style="color: #8A8A8A">· WY</span></span>
+    </div>
+    <div class="floatCard" style="position: absolute; left: 18%; top: 260px; width: 160px; height: 200px; transform: rotate(7deg)">
+      <div style="width: 100%; height: 100%; border-radius: 24px; background: #5D7A55 url('assets/forest-river.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.14)"></div>
+      <span style="position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 720px; background: rgba(255,255,255,.92); font-size: 11px; font-weight: 500; letter-spacing: .03em; color: #212121; white-space: nowrap"><svg width="11" height="11" viewBox="0 0 24 24" fill="#212121" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"></path></svg>Great Smoky Mtns <span style="color: #8A8A8A">· TN</span></span>
+    </div>
+    <div class="floatCard" style="position: absolute; right: 17%; top: 0; width: 170px; height: 215px; transform: rotate(8deg)">
+      <div style="width: 100%; height: 100%; border-radius: 24px; background: #5D7A55 url('assets/river-canoes.jpg') center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.14)"></div>
+      <span style="position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 720px; background: rgba(255,255,255,.92); font-size: 11px; font-weight: 500; letter-spacing: .03em; color: #212121; white-space: nowrap"><svg width="11" height="11" viewBox="0 0 24 24" fill="#212121" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"></path></svg>Olympic <span style="color: #8A8A8A">· WA</span></span>
+    </div>
+    <div class="floatCard" style="position: absolute; right: 3%; top: 230px; width: 190px; height: 240px; transform: rotate(-7deg)">
+      <div style="width: 100%; height: 100%; border-radius: 24px; background: #5D7A55 url('assets/river-kayak.jpg') 65% center / cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,.14)"></div>
+      <span style="position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 720px; background: rgba(255,255,255,.92); font-size: 11px; font-weight: 500; letter-spacing: .03em; color: #212121; white-space: nowrap"><svg width="11" height="11" viewBox="0 0 24 24" fill="#212121" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"></path></svg>Glacier <span style="color: #8A8A8A">· MT</span></span>
+    </div>
+    <div data-reveal style="position: relative; text-align: center; padding-top: 110px; max-width: 520px; margin: 0 auto">
+      <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase"><span style="width: 7px; height: 7px; border-radius: 50%; background: #CEE253"></span>Featured Destinations</span>
+      <h2 style="margin: 20px 0 0; font-size: 42px; line-height: 1.12; font-weight: 400; letter-spacing: .005em; color: #212121"><span style="color: #9A9A9A">Best places</span><br>to visit this season</h2>
+      <p style="margin: 20px 0 30px; font-size: 15px; line-height: 1.6; letter-spacing: .02em; color: #6B6B6B">From geysers and glaciers to misty mountains and rainforest rivers — our most-loved parks, picked by our guides.</p>
+      <div style="display: inline-flex; gap: 10px; flex-wrap: wrap; justify-content: center">
+        <a href="#" class="btnPill btnAccent" style="background: #CEE253; color: #212121; padding: 13px 28px; border-radius: 720px; font-size: 14px; font-weight: 500; letter-spacing: .04em">Explore Destinations</a>
+        <a href="#" class="btnPill btnOutlineDark" style="border: 1px solid #CFCFCF; color: #212121; padding: 12px 26px; border-radius: 720px; font-size: 14px; font-weight: 500; letter-spacing: .04em">View Featured Tour</a>
+      </div>
+    </div>
+  </div>
+  <div style="max-width: 1400px; margin: 30px auto 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap">
+    <span style="font-size: 12px; font-weight: 700; line-height: 1.4; letter-spacing: .02em; color: #212121">Follow us<br>on Social Media</span>
+    <span style="display: flex; gap: 8px"><a href="#" class="socialIcon" style="width: 34px; height: 34px; border-radius: 50%; background: #1B2B1F; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 00-4 4v2H8v4h2v7h4v-7h3l1-4h-4V8z"></path></svg></a><a href="#" class="socialIcon" style="width: 34px; height: 34px; border-radius: 50%; background: #1B2B1F; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M22 8.2a3 3 0 00-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 002 8.2 31 31 0 002 12a31 31 0 00.1 3.8 3 3 0 002.1 2.1c1.9.5 7.8.5 7.8.5s6 0 7.9-.5a3 3 0 002.1-2.1A31 31 0 0022 12a31 31 0 000-3.8zM10 15V9l5 3z"></path></svg></a><a href="#" class="socialIcon" style="width: 34px; height: 34px; border-radius: 50%; background: #1B2B1F; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M4 4h4.5l4 5.5L17 4h3l-6 7 6.5 9H16l-4.3-6-5.2 6H3.5l6.7-7.6z"></path></svg></a><a href="#" class="socialIcon" style="width: 34px; height: 34px; border-radius: 50%; background: #1B2B1F; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M7 3h10a4 4 0 014 4v10a4 4 0 01-4 4H7a4 4 0 01-4-4V7a4 4 0 014-4zm5 5a4 4 0 100 8 4 4 0 000-8zm5.5-1.5a1 1 0 100 2 1 1 0 000-2z"></path></svg></a><a href="#" class="socialIcon" style="width: 34px; height: 34px; border-radius: 50%; background: #1B2B1F; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M15 3c.4 2 1.7 3.5 4 3.7v3.2c-1.5 0-2.8-.5-4-1.3V15a6 6 0 11-6-6v3.2a2.8 2.8 0 102.8 2.8V3z"></path></svg></a></span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="position: relative; overflow: hidden; color: #FFFFFF; background: #15241A">
+  <div aria-hidden="true" style="position: absolute; inset: -60px; background: url('assets/hero-topdown.jpg') center 30% / cover no-repeat; filter: blur(40px) saturate(1.1); opacity: .75"></div>
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,30,20,.72) 0%, rgba(14,30,20,.55) 55%, rgba(14,30,20,.8) 100%)"></div>
+  <!-- CLOUD SHAPE divider (flipped) from the section above -->
+  <div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -60px; height: 320px; z-index: 1; pointer-events: none; overflow: hidden; transform: scaleY(-1)">
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 220px; background: linear-gradient(180deg, rgba(247,247,247,0) 0%, rgba(247,247,247,.7) 50%, #F7F7F7 75%)"></div>
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: -8%; bottom: -150px; width: 640px; height: auto; opacity: 0.9; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 14%; bottom: -175px; width: 560px; height: auto; opacity: 0.85; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 32%; bottom: -140px; width: 620px; height: auto; opacity: 0.95; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 50%; bottom: -170px; width: 600px; height: auto; opacity: 0.9; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 66%; bottom: -145px; width: 640px; height: auto; opacity: 0.9; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 84%; bottom: -165px; width: 580px; height: auto; opacity: 0.95; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 2%; bottom: -215px; width: 700px; height: auto; opacity: 1; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 26%; bottom: -230px; width: 720px; height: auto; opacity: 1; filter: brightness(.97);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 48%; bottom: -220px; width: 700px; height: auto; opacity: 1; filter: brightness(.97); transform: scaleX(-1);">
+    <img class="cloudPuff" src="assets/cloud.webp" alt="" style="position: absolute; left: 72%; bottom: -225px; width: 740px; height: auto; opacity: 1; filter: brightness(.97);">
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 140px; background: linear-gradient(180deg, rgba(247,247,247,0) 0%, #F7F7F7 45%, #F7F7F7 100%)"></div>
+  </div>
+  <div style="position: relative; max-width: 1400px; margin: 0 auto; z-index: 2; padding: 180px 50px 0">
+    <div style="display: flex; justify-content: space-between; gap: 48px; flex-wrap: wrap">
+      <div style="flex: 1 1 380px">
+        <a href="#" style="display: inline-flex"><svg viewBox="0 0 220 220" width="104" height="104" role="img" aria-label="Wild About America" style="flex: none; display: block">
+  <defs><clipPath id="wbTopF"><rect x="0" y="0" width="220" height="114"></rect></clipPath></defs>
+  <circle cx="110" cy="110" r="100" fill="#1E2E23"></circle>
+  <circle cx="110" cy="110" r="104" fill="none" stroke="#FFFFFF" stroke-width="4"></circle>
+  <circle cx="110" cy="110" r="95" fill="none" stroke="#FFFFFF" stroke-width="1.6"></circle>
+  <g clip-path="url(#wbTopF)">
+    <circle cx="132" cy="74" r="21" fill="#CEE253"></circle>
+    <path d="M40 112 L62 92 L68 96 L80 82 L88 88 L104 62 L111 70 L118 54 L134 80 L141 75 L170 112 Z" fill="#FFFFFF"></path>
+    <path d="M118 54 L114 70 L118 67 L115 84 L123 72 L121 64 Z M104 62 L100 75 L104 72 L101 84 L107 74 Z M80 82 L77 93 L81 90 L79 98 L84 90 Z M141 75 L140 86 L146 84 Z" fill="#1E2E23"></path>
+    
+    <path d="M46 80 l-5 9 h3 l-6 9 h3 l-6 10 h4 v4 h14 v-4 h4 l-6-10 h3 l-6-9 h3 Z M34 94 l-4 7 h2 l-4 7 h3 v4 h8 v-4 h3 l-4-7 h2 Z M176 80 l-5 9 h3 l-6 9 h3 l-6 10 h4 v4 h14 v-4 h4 l-6-10 h3 l-6-9 h3 Z M188 94 l-4 7 h2 l-4 7 h3 v4 h8 v-4 h3 l-4-7 h2 Z" fill="#FFFFFF"></path>
+  </g>
+  <path d="M8 110 L212 110 L208 134 L212 158 L8 158 L12 134 Z" fill="#1E2E23" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"></path>
+  <circle cx="24" cy="134" r="3" fill="#FFFFFF"></circle><circle cx="196" cy="134" r="3" fill="#FFFFFF"></circle>
+  <text x="110" y="143" text-anchor="middle" textLength="152" lengthAdjust="spacingAndGlyphs" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="700" font-size="25" fill="#FFFFFF">WILDABOUTAMERICA</text>
+  <text x="72" y="183" text-anchor="middle" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="500" font-size="10" letter-spacing="3" fill="#FFFFFF">ESTD</text>
+  <text x="110" y="196" text-anchor="middle" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="700" font-size="34" fill="#CEE253">W</text>
+  <text x="149" y="183" text-anchor="middle" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="500" font-size="10" letter-spacing="3" fill="#FFFFFF">2026</text>
+</svg>
+</a>
+        <p style="margin: 26px 0 30px; font-size: 14px; line-height: 1.5; letter-spacing: .02em; color: rgba(255,255,255,.65)">Wild About America Tours<br>1250 Canyon Trail Road, Suite 4<br>Moab, UT 84532, United States</p>
+        <div style="display: flex; flex-direction: column; gap: 14px; font-size: 14px; letter-spacing: .02em">
+          <span style="display: flex; align-items: center; gap: 12px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="13" height="13" viewBox="0 0 24 24" fill="#1B2B1F" aria-hidden="true"><path d="M3 6h18v12H3z" fill="none" stroke="#1B2B1F" stroke-width="2.4"></path><path d="M3 7l9 6 9-6" fill="none" stroke="#1B2B1F" stroke-width="2.4"></path></svg></span>hello@wildaboutamerica.co</span>
+          <span style="display: flex; align-items: center; gap: 12px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="13" height="13" viewBox="0 0 24 24" fill="#1B2B1F" aria-hidden="true"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"></path></svg></span>+1 (555) 014-2290</span>
+          <span style="display: flex; align-items: center; gap: 12px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="13" height="13" viewBox="0 0 24 24" fill="#1B2B1F" aria-hidden="true"><path d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.6L5 21l4.3-2.2c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z"></path></svg></span>+1 (555) 014-2291</span>
+        </div>
+      </div>
+      <div style="flex: 1 1 640px; display: flex; justify-content: flex-end; gap: 30px; flex-wrap: wrap">
+      <div style="flex: 0 1 300px; min-width: 220px">
+        <div style="font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.6); margin-bottom: 12px">Tours</div>
+        <a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Day Tours<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Multi Day Tours<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Destinations<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Pricing<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+      </div>
+      <div style="flex: 0 1 300px; min-width: 220px">
+        <div style="font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.6); margin-bottom: 12px">Company</div>
+        <a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Our Guides<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">About Us<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Testimonials<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a href="#" class="footerLink" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.28); font-size: 14px; letter-spacing: .02em">Contact<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+      </div>
+      </div>
+    </div>
+    <div aria-hidden="true" style="margin-top: 60px; font-size: 175px; line-height: .9; font-weight: 700; letter-spacing: -.02em; text-align: center; color: rgba(210,225,205,.28); white-space: nowrap; overflow: hidden">wildaboutamerica</div>
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 26px 0 28px; font-size: 12px; letter-spacing: .02em">
+      <span style="display: flex; flex-wrap: wrap; align-items: center">
+        <a href="#" style="padding-right: 16px">Privacy Policy</a><a href="#" style="padding: 0 16px; border-left: 1px solid rgba(255,255,255,.35)">Terms</a><a href="#" style="padding: 0 16px; border-left: 1px solid rgba(255,255,255,.35)">Booking Policy</a><a href="#" style="padding-left: 16px; border-left: 1px solid rgba(255,255,255,.35)">FAQ</a>
+      </span>
+      <span style="color: rgba(255,255,255,.6)">© 2026 Wild About America. All rights reserved. <span style="color: #FFFFFF; font-weight: 500; margin-left: 12px">Designed by wemisc</span></span>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

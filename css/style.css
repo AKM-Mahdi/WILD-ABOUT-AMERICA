@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Wild About America — animations & interactions
+   WordPress: paste this whole file into Appearance > Customize > Additional CSS
+   (or your child theme's style.css). Class names match the ones in index.html.
+   ========================================================================== */
+
+/* Base reset used by the page */
+html { scroll-behavior: smooth; }
+html, body { margin: 0; }
+body { background: #F7F7F7; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; }
+
+/* ---------- Shared easing ---------- */
+:root {
+  --easeOut: cubic-bezier(.22, 1, .36, 1);
+  --accent: #CEE253;
+  --ink: #1B2B1F;
+}
+
+/* ---------- Scroll reveal (JS adds .revealItem, then .isVisible) ---------- */
+/* uses the independent "translate" property so it never fights inline transforms */
+.revealItem { opacity: 0; translate: 0 34px; transition: opacity .9s var(--easeOut), translate .9s var(--easeOut); transition-delay: var(--revealDelay, 0s); }
+.revealItem.isVisible { opacity: 1; translate: 0 0; }
+
+/* ---------- Hero ---------- */
+/* hero background slider: images cross-fade with a slow "Ken Burns" zoom */
+.heroBg { position: absolute; inset: 0; overflow: hidden; will-change: translate; }
+.heroSlide { position: absolute; inset: 0; background-size: cover; opacity: 0; transform: scale(1.12); transition: opacity 1.8s ease, transform 8s ease-out; }
+.heroSlide.isActive { opacity: 1; transform: scale(1); }
+
+/* hero slider controls (arrows + progress dots), sits above the clouds */
+.heroControls { position: absolute; left: 50%; bottom: 300px; z-index: 3; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; }
+.heroArrow { width: 38px; height: 38px; border: 0; border-radius: 50%; background: rgba(255,255,255,.2); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background-color .3s ease, transform .3s var(--easeOut); }
+.heroArrow:hover { background: var(--accent); color: var(--ink); transform: scale(1.08); }
+.heroDots { display: flex; gap: 8px; }
+.heroDots button { position: relative; width: 34px; height: 3px; padding: 0; border: 0; border-radius: 3px; background: rgba(255,255,255,.35); overflow: hidden; cursor: pointer; }
+.heroDots button::after { content: ""; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+.heroDots button.isActive::after { animation: heroProgress var(--heroDelay, 6s) linear forwards; }
+.heroDots button.isDone::after { transform: scaleX(1); }
+@keyframes heroProgress { to { transform: scaleX(1); } }
+
+/* hero text fades up on page load */
+.heroIntro > * { opacity: 0; translate: 0 28px; animation: heroIn 1.1s var(--easeOut) forwards; }
+.heroIntro > *:nth-child(1) { animation-delay: .15s; }
+.heroIntro > *:nth-child(2) { animation-delay: .3s; }
+.heroIntro > *:nth-child(3) { animation-delay: .5s; }
+@keyframes heroIn { to { opacity: 1; translate: 0 0; } }
+
+/* clouds drift gently left/right */
+.cloudPuff { animation: cloudDrift 14s ease-in-out infinite alternate; }
+.cloudPuff:nth-of-type(2n) { animation-duration: 18s; animation-direction: alternate-reverse; }
+.cloudPuff:nth-of-type(3n) { animation-duration: 22s; }
+@keyframes cloudDrift { from { translate: -24px 0; } to { translate: 24px 0; } }
+
+/* ---------- Header ---------- */
+/* header turns into a dark glass bar once you scroll */
+.siteHeader { transition: background .4s ease, padding .4s ease, box-shadow .4s ease; }
+.siteHeader.isSticky { position: fixed !important; top: 0; left: 0; right: 0; z-index: 50 !important; padding-top: 6px !important; padding-bottom: 6px !important; background: rgba(21, 36, 26, .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px rgba(0,0,0,.18); animation: headerDrop .5s var(--easeOut); }
+@keyframes headerDrop { from { translate: 0 -100%; } to { translate: 0 0; } }
+.siteHeader .siteLogo svg { transition: width .4s ease, height .4s ease; }
+.siteHeader.isSticky .siteLogo svg { width: 52px; height: 52px; }
+
+/* nav links: underline grows from the left */
+.navlink { position: relative; padding: 14px 18px; letter-spacing: .03em; display: inline-flex; align-items: center; gap: 6px; transition: opacity .2s; }
+.navlink::after { content: ""; position: absolute; left: 18px; right: 18px; bottom: 8px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s var(--easeOut); }
+.navlink:hover::after { transform: scaleX(1); }
+
+/* hamburger (mobile only) */
+.menuToggle { display: none; width: 42px; height: 42px; border: 0; border-radius: 50%; background: rgba(255,255,255,.22); backdrop-filter: blur(8px); cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+.menuToggle span { width: 18px; height: 2px; background: #FFFFFF; border-radius: 2px; transition: transform .3s ease, opacity .3s ease; }
+.menuOpen .menuToggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menuOpen .menuToggle span:nth-child(2) { opacity: 0; }
+.menuOpen .menuToggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ---------- Buttons ---------- */
+/* every pill button lifts slightly */
+.btnPill { transition: transform .35s var(--easeOut), box-shadow .35s var(--easeOut), background-color .3s ease, color .3s ease, border-color .3s ease; }
+.btnPill:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.14); }
+/* lime buttons flip to dark green */
+.btnAccent:hover { background: var(--ink) !important; color: #FFFFFF !important; }
+/* outline buttons fill in */
+.btnOutline:hover { background: #FFFFFF !important; color: #212121 !important; border-color: #FFFFFF !important; }
+.btnOutlineDark:hover { background: var(--ink) !important; color: #FFFFFF !important; border-color: var(--ink) !important; }
+
+/* round arrow buttons spin to point forward and turn lime */
+.arrowLink .arrowCircle { transition: transform .4s var(--easeOut), background-color .3s ease; }
+.arrowLink:hover .arrowCircle { transform: rotate(45deg); background: var(--accent) !important; }
+
+/* footer link rows slide their arrow */
+.footerLink svg { transition: transform .35s var(--easeOut); }
+.footerLink:hover svg { transform: translate(3px, -3px); }
+.footerLink:hover { color: var(--accent); }
+
+/* social icons pop */
+.socialIcon { transition: transform .3s var(--easeOut), background-color .3s ease; }
+.socialIcon:hover { transform: translateY(-3px) scale(1.06); background: #3A5A44 !important; }
+
+/* glass slider arrows */
+.sliderBtn { cursor: pointer; transition: background-color .3s ease, transform .3s var(--easeOut); }
+.sliderBtn:hover { background: rgba(255,255,255,.5) !important; transform: scale(1.08); }
+
+/* ---------- Cards ---------- */
+/* tour package cards lift; image zooms gently */
+.tourCard { transition: transform .5s var(--easeOut), box-shadow .5s var(--easeOut); }
+.tourCard:hover { transform: translateY(-8px); box-shadow: 0 24px 50px rgba(27,43,31,.12); }
+.tourCardImg { transition: transform .7s var(--easeOut), filter .5s ease; }
+.tourCard:hover .tourCardImg { transform: scale(1.03); filter: saturate(1.15); }
+
+/* ---------- Day tour slider ---------- */
+.slideLayer { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transform: scale(1.06); transition: opacity 1s ease, transform 6s ease; }
+.slideLayer.isActive { opacity: 1; transform: scale(1); }
+.slideText { transition: opacity .45s ease, translate .45s var(--easeOut); }
+.slideText.isChanging { opacity: 0; translate: 0 12px; }
+.sliderDots { display: flex; gap: 6px; margin-top: 14px; }
+.sliderDots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 99px; background: rgba(255,255,255,.5); cursor: pointer; transition: width .4s var(--easeOut), background-color .3s ease; }
+.sliderDots button.isActive { width: 22px; background: var(--accent); }
+
+/* ---------- Perspective photo strip ---------- */
+/* endless slow drift; pauses on hover */
+.stripTrack { display: flex; animation: stripMove 60s linear infinite; }
+.stripTrack > div { margin-right: 28px; }
+.photoStripWrap:hover .stripTrack { animation-play-state: paused; }
+@keyframes stripMove { from { transform: translateX(0); } to { transform: translateX(33.3333%); } }
+.stripTrack > div { transition: transform .5s var(--easeOut); }
+.stripTrack > div:hover { transform: translateY(-14px) scale(1.03); }
+
+/* ---------- Featured destination floating photos ---------- */
+.floatCard { animation: floatY 6s ease-in-out infinite; }
+.floatCard:nth-of-type(2) { animation-delay: -1.5s; animation-duration: 7s; }
+.floatCard:nth-of-type(3) { animation-delay: -3s; animation-duration: 6.5s; }
+.floatCard:nth-of-type(4) { animation-delay: -4.5s; animation-duration: 7.5s; }
+@keyframes floatY { 0%, 100% { translate: 0 0; } 50% { translate: 0 -14px; } }
+
+/* stats number "pop" when counted */
+.countUp { display: inline-block; font-variant-numeric: tabular-nums; }
+
+/* ---------- Respect reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .revealItem { opacity: 1; translate: none; }
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width: 1100px) {
+  .floatCard { display: none; }
+  .heroTitle { font-size: 52px !important; }
+}
+@media (max-width: 900px) {
+  section, footer > div[style*="max-width"], .siteHeader { padding-left: 20px !important; padding-right: 20px !important; }
+  .siteHeader .mainNav, .siteHeader .headerRight .navlink { display: none !important; }
+  .menuToggle { display: inline-flex; }
+  .siteLogo, .headerRight { min-width: 0 !important; }
+  .siteHeader > div { flex-wrap: nowrap !important; }
+  .menuOpen .mainNav { display: flex !important; position: fixed; inset: 0; z-index: 60; flex-direction: column; justify-content: center; gap: 8px; background: rgba(21,36,26,.96); font-size: 22px !important; }
+  .menuOpen .menuToggle { position: fixed; top: 22px; right: 20px; z-index: 61; }
+  .heroSection { min-height: 820px !important; }
+  .heroControls { bottom: 250px; }
+  .heroTitle { font-size: 42px !important; }
+  .statNumber { font-size: 64px !important; }
+  .stripTrack > div { width: 220px !important; height: 290px !important; }
+  .photoStripWrap { height: 360px !important; }
+  .statsSection { height: auto !important; }
+  h2 { font-size: 30px !important; }
+  .bigWord { font-size: 15vw !important; }
+}
+@media (max-width: 560px) {
+  .heroBottom { flex-direction: column; align-items: flex-start !important; }
+  .heroTitle { font-size: 36px !important; }
+  .headerRight .btnPill { padding: 7px 14px !important; }
+}
